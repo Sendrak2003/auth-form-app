@@ -1,0 +1,79 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "user@yandex.ru",
+      "password": "password123",
+      "name": "Иван Иванов",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9"
+    },
+    {
+      "id": "2",
+      "email": "admin@yandex.ru",
+      "password": "admin123",
+      "name": "Администратор",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ0"
+    },
+    {
+      "id": "3",
+      "email": "test@mail.ru",
+      "password": "test123",
+      "name": "Тестовый Пользователь",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ1"
+    }
+  ],
+  "loginAttempts": [],
+  "verificationCodes": [
+    {
+      "id": "1",
+      "email": "user@yandex.ru",
+      "code": "123456",
+      "expiresAt": "2025-12-31T23:59:59.000Z",
+      "attempts": 0,
+      "isUsed": false,
+      "createdAt": "2025-01-01T00:00:00.000Z",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+      "deviceInfo": "Desktop Chrome"
+    },
+    {
+      "id": "2",
+      "email": "admin@yandex.ru",
+      "code": "654321",
+      "expiresAt": "2025-12-31T23:59:59.000Z",
+      "attempts": 0,
+      "isUsed": false,
+      "createdAt": "2025-01-01T00:00:00.000Z",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+      "deviceInfo": "Desktop Chrome"
+    },
+    {
+      "id": "3",
+      "email": "test@mail.ru",
+      "code": "111111",
+      "expiresAt": "2025-12-31T23:59:59.000Z",
+      "attempts": 0,
+      "isUsed": false,
+      "createdAt": "2025-01-01T00:00:00.000Z",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+      "deviceInfo": "Desktop Chrome"
+    }
+  ],
+  "usedCodes": [
+    {
+      "id": "example",
+      "email": "test@mail.ru",
+      "code": "111111",
+      "expiresAt": "2025-12-31T23:59:59.000Z",
+      "attempts": 1,
+      "isUsed": true,
+      "createdAt": "2025-01-01T00:00:00.000Z",
+      "usedAt": "2025-01-01T00:00:00.000Z",
+      "ipAddress": "127.0.0.1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+      "deviceInfo": "Desktop Chrome"
+    }
+  ]
+}
